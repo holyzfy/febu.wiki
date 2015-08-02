@@ -19,7 +19,7 @@
 * [回滚](#回滚)
 
 ### 发布到测试环境
-
+[查看图片](https://cdn.rawgit.com/holyzfy/febu/master/docs/development.svg)
 ```
 sequenceDiagram
 	participant 远程仓库
@@ -41,39 +41,41 @@ sequenceDiagram
 ```
 
 ### 发布到生产环境
+[查看图片](https://cdn.rawgit.com/holyzfy/febu/master/docs/production.svg)
 ```
 sequenceDiagram
-	participant 远程仓库
-	participant src
-	participant build
-	participant production
-	opt 未初始化
-		远程仓库->>src: git clone
-	end
-	远程仓库->>src: git pull
-	src->>src: git.checkout
-	src->>production: 除js、css的静态资源：打版本
-	src->>build: css: 替换静态资源内链
-	build->>production: 压缩，打版本
-	alt AMD
-		src->>build: js: optimize
-		build->>production: 打版本
-		src->>build: config.js: 替换paths值
-		build->>production: 压缩，打版本
-	else 非AMD
-		src->production: js: 压缩，打版本
-	end
-	src->>build: VM: 替换静态资源内链
-	build->>production: 处理特殊标记
-	Note right of build: _group, _inline, _compress<br/>
-	build->>production: 复制VM
-	production->>production: 后处理
+    participant 远程仓库
+    participant src
+    participant build
+    participant production
+    opt 未初始化
+        远程仓库->>src: git clone
+    end
+    远程仓库->>src: git pull
+    src->>src: git.checkout
+    src->>production: 除js、css的静态资源：打版本
+    src->>build: css: 替换静态资源内链
+    build->>production: 压缩，打版本
+    alt AMD
+        src->>build: js: optimize
+        build->>production: 打版本
+        src->>build: config.js: 替换paths值
+        build->>production: 压缩，打版本
+    else 非AMD
+        src->production: js: 压缩，打版本
+    end
+    src->>build: VM: 替换静态资源内链
+    build->>production: 处理特殊标记
+    Note right of build: _group, _inline, _compress<br/>
+    build->>production: 复制VM
+    production->>production: 后处理
 ```
 
 ### 回滚
+[查看图片](https://cdn.rawgit.com/holyzfy/febu/master/docs/rollback.svg)
 ```
 sequenceDiagram
-	production->>production: git.checkout
+    production->>production: git.checkout
 ```
 
 ## 约定规则
