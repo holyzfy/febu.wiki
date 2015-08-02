@@ -72,7 +72,7 @@ sequenceDiagram
 ```
 
 ### 回滚
-[查看图片](https://cdn.rawgit.com/holyzfy/d648767580c9c3daafda/raw/2c61f64ca1abae914e7d6a1836c016e4065cbd8d/febu_rollback.svg)
+[查看图片](https://cdn.rawgit.com/holyzfy/d648767580c9c3daafda/raw/73390e075e0e5ad21a7227c6a971bcd9c2940287/febu_rollback.svg)
 ```
 sequenceDiagram
     production->>production: git.checkout
