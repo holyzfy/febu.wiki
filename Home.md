@@ -32,7 +32,7 @@ sequenceDiagram
 	远程仓库->>src: git pull
 	src->>src: git.checkout
 	src->>development: 复制静态资源
-	opt is AMD
+	opt AMD
 		src->>build: js: optimize
 		build->>development: 复制js
 	end
