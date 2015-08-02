@@ -77,12 +77,36 @@ sequenceDiagram
 ```
 
 ## 约定规则
+**项目根目录**：符合AMD规范的项目，www作为项目根目录（[示例](https://github.com/requirejs/example-multipage)）；其他情况时，仓库根目录作为项目根目录
 
-* inc
-* _group
-* _inline
-* _compress
-* AMD
+**inc**：inc目录存放模板碎片，模板里的静态资源路径是相对于项目根目录
+
+**生产环境**：模板文件里script，link标签可以使用以下属性
+* `_group`：合并多个标签的外部资源
+* `_inline`：外部资源的内容打印到当前位置
+* `_compress`：与_inline配合使用，打印压缩后的内容
+
+### _group示例
+原始代码
+```html
+<link rel="stylesheet" href="css/common.css" _group="all">
+<link rel="stylesheet" href="css/index.css" _group="all">
+```
+处理后
+```html
+<link rel="stylesheet" href="//img1.febucdn.com/my_project/style/all.f9e3196e67.css">
+```
+### _inline和_compress示例
+原始代码
+```html
+<script src="js/config.js" _inline _compress></script>
+```
+处理后
+```html
+<script>
+require.config({waitSeconds:0,shim:{highcharts:["jquery"],highcharts_more:["highcharts"],url:{exports:"url"},"jquery.pagination":["jquery"],"jquery.event.drag":["jquery"],"jquery.validate":["jquery"],"jquery.validate_common":["jquery.validate"]},paths:{arttemplate:"//img1.febucdn.com/f2e/my_project/js/arttemplate-404a5647dd",common:"//img1.febucdn.com/f2e/my_project/js/common-77fc0b9010",detail:"//img1.febucdn.com/f2e/my_project/js/detail-35cbe12497"}});
+</script>
+```
 
 ## 集成Jenkins
 
