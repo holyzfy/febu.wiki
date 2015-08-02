@@ -19,7 +19,7 @@
 * [回滚](#回滚)
 
 ### 发布到测试环境
-[查看图片](https://cdn.rawgit.com/holyzfy/febu/master/docs/development.svg)
+[查看图片](https://cdn.rawgit.com/holyzfy/d648767580c9c3daafda/raw/2c61f64ca1abae914e7d6a1836c016e4065cbd8d/febu_development.svg)
 ```
 sequenceDiagram
 	participant 远程仓库
@@ -41,7 +41,7 @@ sequenceDiagram
 ```
 
 ### 发布到生产环境
-[查看图片](https://cdn.rawgit.com/holyzfy/febu/master/docs/production.svg)
+[查看图片](https://cdn.rawgit.com/holyzfy/d648767580c9c3daafda/raw/2c61f64ca1abae914e7d6a1836c016e4065cbd8d/febu_production.svg)
 ```
 sequenceDiagram
     participant 远程仓库
@@ -72,7 +72,7 @@ sequenceDiagram
 ```
 
 ### 回滚
-[查看图片](https://cdn.rawgit.com/holyzfy/febu/master/docs/rollback.svg)
+[查看图片](https://cdn.rawgit.com/holyzfy/d648767580c9c3daafda/raw/2c61f64ca1abae914e7d6a1836c016e4065cbd8d/febu_rollback.svg)
 ```
 sequenceDiagram
     production->>production: git.checkout
