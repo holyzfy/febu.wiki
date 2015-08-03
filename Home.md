@@ -4,7 +4,7 @@
 * [febu部署流程](#febu部署流程)
 * [约定规则](#约定规则)
 * [集成Jenkins](#集成jenkins)
-* [未来功能](#未来功能)
+* [TODO](#todo)
 
 ## 相关前端优化规则
 
@@ -84,9 +84,13 @@ sequenceDiagram
 **inc**：inc目录存放模板碎片，模板里的静态资源路径是相对于项目根目录
 
 **生产环境**：模板文件里script，link标签可以使用以下属性
-* `_group`：合并多个标签的外部资源
-* `_inline`：外部资源的内容打印到当前位置
-* `_compress`：与_inline配合使用，打印压缩后的内容
+
+| 属性 | 描述 |
+| :------- | :-------- |
+| _group | 合并多个标签的外部资源 |
+| _inline | 合并多个标签的外部资源 |
+| _compress | 与_inline配合使用，打印压缩后的内容 |
+
 
 ### _group示例
 原始代码
@@ -121,7 +125,7 @@ npm install
 gulp development --repo https://github.com/holyzfy/trygit ## 示例 发布到测试环境
 ```
 
-## 未来功能
+## TODO
 
 * 组件化
 * 推送
