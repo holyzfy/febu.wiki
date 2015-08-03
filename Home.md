@@ -116,14 +116,44 @@ require.config({waitSeconds:0,shim:{highcharts:["jquery"],highcharts_more:["high
 
 ## 集成Jenkins
 
+### 系统配置
+
 0. 配置node.js
-0. 导入环境变量
-0. node shell
-```markup
-git clone https://github.com/holyzfy/febu
-npm install
-gulp development --repo https://github.com/holyzfy/trygit ## 示例 发布到测试环境
-```
+
+    | 别名 | 安装目录 |
+    | ---- | ------ |
+    | nodejs | /usr/local/bin |
+
+0. 配置环境变量
+
+    | 键 | 值 | 
+    | --- | --- | 
+    | DEBUG | febu* |
+
+### 项目配置
+
+0. 源码管理
+
+    Git
+    
+    | Repository URL | Branches to build |
+    | -------------- | ----------------- |
+    | https://github.com/holyzfy/febu | */master |
+
+0. 构建环境
+
+    * [x] Provide Node & npm bin/ folder to PATH
+
+    install: 选择 nodejs
+
+0. 构建
+    
+    Execute shell
+    ```markup
+    git clone https://github.com/holyzfy/febu
+    npm install
+    gulp development --repo https://github.com/holyzfy/trygit ## 示例 发布到测试环境
+    ```
 
 ## TODO
 
