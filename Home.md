@@ -95,8 +95,8 @@ sequenceDiagram
 ### _group示例
 原始代码
 ```html
-<link rel="stylesheet" href="css/common.css" _group="all">
-<link rel="stylesheet" href="css/index.css" _group="all">
+<link rel="stylesheet" href="style/common.css" _group="all">
+<link rel="stylesheet" href="style/index.css" _group="all">
 ```
 处理后
 ```html
