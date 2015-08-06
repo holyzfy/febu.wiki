@@ -12,7 +12,7 @@
 			web: '//qa.developer.test.com/f2e/trygit/'
 		},
 		production: {
-			web: '//qa.developer.test.com/f2e/trygit/'
+			web: '//img1.testcdn.com/f2e/trygit/'
 		}
 	}
 
