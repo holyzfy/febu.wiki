@@ -81,7 +81,7 @@ sequenceDiagram
 ```
 
 ## 约定规则
-**项目根目录**：使用AMD规范的项目，www作为项目根目录（[示例](https://github.com/holyzfy/amd_template)）；其他情况时，仓库根目录作为项目根目录
+**项目根目录**：符合AMD规范的项目，www作为项目根目录（[示例](https://github.com/holyzfy/amd_template)）；其他情况时，仓库根目录作为项目根目录
 
 **inc**：inc目录存放模板碎片，模板碎片里的静态资源路径是相对于项目根目录
 
