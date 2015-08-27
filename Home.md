@@ -91,7 +91,7 @@ sequenceDiagram
 | :------- | :-------- |
 | _group | 合并多个标签的外部资源 |
 | _inline | 把静态资源的内容直接输出到页面 |
-| _compress | 与_inline配合使用，打印压缩后的内容 |
+| _compress | 与_inline配合使用，输出压缩后的内容 |
 
 
 ### _group示例
