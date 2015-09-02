@@ -24,22 +24,22 @@
 [查看图片](https://cdn.rawgit.com/holyzfy/d648767580c9c3daafda/raw/0db8437ddac6fd8d5a6d28eb3b5cda0a71cc7a72/febu_development.svg)
 ```
 sequenceDiagram
-	participant 远程仓库
-	participant src
-	participant build
-	participant development
-	opt 未初始化
-		远程仓库->>src: git clone
-	end
-	远程仓库->>src: git pull
-	src->>src: git.checkout
-	src->>development: 复制静态资源
-	opt AMD
-		src->>build: js: optimize
-		build->>development: 复制js
-	end
-	src->>development: VM: 替换静态资源链接
-	development->>development: 后处理
+    participant 远程仓库
+    participant src
+    participant build
+    participant development
+    opt 未初始化
+        远程仓库->>src: git clone
+    end
+    远程仓库->>src: git pull
+    src->>src: git.checkout
+    src->>development: 复制静态资源
+    opt AMD
+        src->>build: js: optimize
+        build->>development: 复制js
+    end
+    src->>development: VM: 替换静态资源链接
+    development->>development: 后处理
 ```
 
 ### 发布到生产环境
@@ -95,6 +95,9 @@ sequenceDiagram
 
 
 ### _group示例
+
+对于同一个页面，_group值一样的link标签合并到一起，_group值一样的script标签合并到一起
+
 原始代码
 ```html
 <link rel="stylesheet" href="style/common.css" _group="all">
