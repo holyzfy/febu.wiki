@@ -6,6 +6,7 @@
 * [febu部署流程](#febu部署流程)
 * [约定规则](#约定规则)
 * [集成Jenkins](#集成jenkins)
+* [其他](#其他)
 * [TODO](#todo)
 
 ## 相关前端优化规则
@@ -160,8 +161,24 @@ require.config({waitSeconds:0,shim:{highcharts:["jquery"],highcharts_more:["high
     gulp development --repo https://github.com/holyzfy/trygit ## 示例 发布到测试环境
     ```
 
+## 其他
+如果需要febu忽略某些文件或目录，请在**项目根目录**创建`febu.json`文件。
+
+* 文件内容需要是合法的JSON格式
+* 填写ignore字段，目录以/结尾
+
+febu.json示例
+
+```json
+{
+    "ignore": [
+        "test/",
+        "demo.html"
+    ]
+}
+```
+
 ## TODO
 
-* 组件化
 * 推送
 * 本地调试生产环境的静态资源
